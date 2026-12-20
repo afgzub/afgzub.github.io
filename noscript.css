@@ -1,0 +1,3 @@
+/* Used only when JavaScript is off */
+.burger{display:none}
+.nav li:hover .drop,.nav li:focus-within .drop{visibility:visible;-webkit-clip-path:none;clip-path:none}
